@@ -36,7 +36,7 @@
     if (typeof Lenis === 'undefined' || prefersReducedMotion) return;
 
     lenis = new Lenis({
-      duration: 2,
+      duration: 1.8,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       orientation: 'vertical',
       gestureOrientation: 'vertical',
@@ -475,6 +475,7 @@
     initRingFloat();
     initContactForm();
     initCursorGlow();
+    initBackToTop();
   }
 
   /* --- Navbar: scroll state + active section --- */
@@ -860,6 +861,35 @@
       glow.style.left = e.clientX + 'px';
       glow.style.top = e.clientY + 'px';
     }));
+  }
+
+  /* --- Back to Home button --- */
+  function initBackToTop() {
+    const btn = $('#backToTop');
+    const home = $('#home');
+    if (!btn) return;
+
+    const onScroll = rafThrottle(() => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    btn.addEventListener('click', () => {
+      if (lenis) {
+        lenis.scrollTo(home || 0, {
+          offset: 0,
+          duration: 1.3,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        });
+      } else {
+        window.scrollTo({
+          top: 0,
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+        });
+      }
+    });
   }
 
 })();

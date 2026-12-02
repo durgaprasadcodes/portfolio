@@ -2,7 +2,7 @@
   "personal": {
     "name": "Durga Prasad",
     "brand": "Durga Prasad.dev",
-    "role": "Full Stack Developer & Machine Learning Enthusiast",
+    "role": "Full Stack Developer & AI Engineer",
     "location": "Eluru, Andhra Pradesh, India",
     "email": "durgaprasad04289@gmail.com",
     "availability": "Available for Opportunities",
@@ -75,8 +75,8 @@
     },
     "hero": {
       "smallTitle": "Hello, I am",
-      "mainTitle": "DURGA PRASAD",
-      "highlightText": "PYTHON FULL STACK DEVELOPER & MACHINE LEARNING ENTHUSIAST",
+      "mainTitle": "DURGA PRASAD KOTA",
+      "highlightText": "Python Full Stack Developer & AI Engineer",
       "description": "I build modern, scalable web applications and explore machine learning, deep learning, and AI-powered systems.",
       "backgroundText": "PYTHON FULL STACK DEV",
       "image": "assets/me.jpeg"
@@ -182,7 +182,6 @@
         "icon": "fa-solid fa-database",
         "skills": [
           "PostgreSQL",
-          "MySQL",
           "SQLite",
           "Database Design"
         ]
@@ -217,8 +216,11 @@
         "icon": "fa-solid fa-wand-magic-sparkles",
         "skills": [
           "LangChain",
+          "LangGraph",
           "RAG",
+          "MCP",
           "LLMs",
+          "AI Agents",
           "Embeddings",
           "Vector Databases",
           "Prompt Engineering"
@@ -236,7 +238,7 @@
         "title": "Hirelense-ai Resume Analyzer",
         "category": "RAG / AI",
         "description": "An AI-powered application that allows users to upload resumes and shows Pros and Cons Using Retrieval-Augmented Generation.",
-        "image": "assets/hirelense.png",
+        "image": "assets/hirelense.webp",
         "technologies": [
           "React",
           "FastAPI",
@@ -251,7 +253,7 @@
         "title": "E-Commerce Platform",
         "category": "Full Stack",
         "description": "A modern e-commerce application with products, cart functionality, authentication, orders, and an admin dashboard.",
-        "image": "assets/e_commerce.png",
+        "image": "assets/e_commerce.webp",
         "technologies": [
           "React",
           "Django",
@@ -266,7 +268,7 @@
         "title": "Let's Grind DSA",
         "category": "Web Application",
         "description": "A modern platform for practicing data structures and algorithms.",
-        "image": "assets/algoflow.png",
+        "image": "assets/algoflow.webp",
         "technologies": [
           "React",
           "Django",
@@ -280,7 +282,7 @@
         "title": "AP & TS House Price Prediction",
         "category": "ML",
         "description": "A machine learning application that predicts house prices across Andhra Pradesh and Telangana based on property features such as location, area, bedrooms, and amenities.",
-        "image": "assets/house_price_prediction.png",
+        "image": "assets/house_price_prediction.webp",
         "technologies": [
           "Python",
           "Machine Learning",
